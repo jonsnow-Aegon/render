@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: netflix-checker-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true

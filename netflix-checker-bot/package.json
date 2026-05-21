@@ -1,0 +1,19 @@
+{
+  "name": "netflix-checker-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx server.ts",
+    "dev": "tsx server.ts"
+  },
+  "dependencies": {
+    "@types/node": "^25.9.1",
+    "express": "^5.2.1",
+    "fflate": "^0.8.3",
+    "tsx": "^4.22.3"
+  }
+}
